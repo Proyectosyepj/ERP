@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALPHA-BLOCK</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/imagenes/logo.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="top">
+  <button id="menuBtn" class="ib hide" aria-label="Menú">Menú</button>
+  <span class="logo"></span><b class="brand">ALPHA-BLOCK</b>
+  <span class="sp"></span>
+  <button id="bell" class="ib hide" aria-label="Alertas">🔔<i id="bellN">0</i></button>
+  <button id="snd" class="ib" aria-label="Sonido">Sonido: Sí</button>
+  <button id="fs" class="ib" aria-label="Pantalla completa">Pantalla completa</button>
+</header>
+<div id="alerts" class="hide"></div>
+<div id="menuDrop" class="hide"></div>
+
+<section id="login">
+  <div id="bgsq"></div>
+  <div class="card lg">
+    <div class="logo big"></div>
+    <h2>Administrador</h2>
+    <form id="adminForm">
+      <input id="u" placeholder="Usuario" autocomplete="off">
+      <input id="p" type="password" placeholder="Contraseña">
+      <p id="err" class="errt"></p>
+      <button class="btn">Entrar</button>
+    </form>
+    <hr>
+    <h2>Cliente</h2>
+    <form id="cliForm">
+      <input id="cn" placeholder="Nombre del cliente">
+      <button class="btn alt">Entrar como cliente</button>
+    </form>
+  </div>
+</section>
+
+<div id="intro" class="hide">
+  <div id="introWrap">
+    <span id="introTxt"></span>
+    <span id="introRef" aria-hidden="true"></span>
+  </div>
+</div>
+
+<div id="client" class="hide">
+  <main id="cMain"></main>
+  <nav id="cNav">
+    <button data-t="inicio">Inicio</button>
+    <button data-t="comprar">Comprar</button>
+    <button data-t="perfil">Perfil</button>
+    <button data-t="empresa">Empresa</button>
+  </nav>
+</div>
+
+<div id="worker" class="hide">
+  <main id="wMain"></main>
+  <nav id="wNav">
+    <button data-t="estado">Estado</button>
+    <button data-t="actividades">Actividades</button>
+    <button data-t="calendario">Calendario</button>
+    <button data-t="nomina">Nómina</button>
+    <button data-t="avisos">Avisos</button>
+    <button data-t="docs">Documentos</button>
+  </nav>
+</div>
+
+<div id="admin" class="hide">
+  <aside id="side"></aside>
+  <main id="aMain"></main>
+</div>
+
+<div id="area" class="hide">
+  <main id="arMain"></main>
+</div>
+
+<div id="modal" class="hide"><div class="card mbox" id="mbox"></div></div>
+<div id="alarmBox" class="hide"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
